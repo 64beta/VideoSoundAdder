@@ -1,0 +1,13 @@
+# Output and local data
+output/
+save_folder.txt
+
+# FFmpeg binaries
+ffmpeg/
+
+# Python / IDE
+venv/
+.venv/
+__pycache__/
+*.pyc
+.idea/
